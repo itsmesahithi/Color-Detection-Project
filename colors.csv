@@ -1,0 +1,10 @@
+color,color_name,hex,R,G,B
+Red,Red,#FF0000,255,0,0
+Green,Green,#00FF00,0,255,0
+Blue,Blue,#0000FF,0,0,255
+Yellow,Yellow,#FFFF00,255,255,0
+Cyan,Cyan,#00FFFF,0,255,255
+Magenta,Magenta,#FF00FF,255,0,255
+Black,Black,#000000,0,0,0
+White,White,#FFFFFF,255,255,255
+Gray,Gray,#808080,128,128,128
